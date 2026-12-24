@@ -1,0 +1,29 @@
+Pico, il robot di Omino Chat per Antigravity IDE su Windows
+15 dicembre 2026
+
+Prima di cominciare
+Installa l'estensione Codex di OpenAI in Antigravity IDE e aprila almeno una volta.
+Se hai scaricato lo ZIP, scegli "Estrai tutto"
+e usa i file nella cartella estratta.
+
+Installazione
+1. Fai doppio clic su Installa.cmd e attendi la conferma "Omino installato".
+2. Salva il lavoro aperto in Antigravity IDE, premi F1 e seleziona
+   "Developer: Reload Window".
+3. Apri Codex. Pico atterra sopra la casella del messaggio.
+
+Per provarlo senza installare nulla, apri Anteprima.html nel browser.
+Clicca sull'omino per il portatile. Trascinalo in alto e lascialo per il paracadute.
+Lancialo veloce di lato dall'alto per planare. Spostalo di lato lungo il bordo
+per il jetpack. Dopo un minuto di inattività si addormenta.
+Con le animazioni di sistema ridotte resta fermo.
+
+Per rimuoverlo, fai doppio clic su Rimuovi.cmd e ricarica la finestra con F1.
+Se scompare dopo un aggiornamento di Codex, riesegui Installa.cmd e ricarica.
+
+Il kit usa Node.js o il motore incluso in Antigravity IDE. Non servono servizi
+in background. Agisce solo sull'estensione Codex del profilo Windows corrente.
+Aggiunge un file JavaScript e il relativo richiamo nella pagina del pannello.
+Conserva una copia del file originale in %LOCALAPPDATA%\OminoCodex\backup.
+Se la struttura della versione installata non è riconosciuta, verifica la
+compatibilità prima di procedere. Non copiare l'estensione da un altro computer.

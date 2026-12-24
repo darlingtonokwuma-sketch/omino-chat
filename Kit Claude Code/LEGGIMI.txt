@@ -1,0 +1,31 @@
+Omino Claude per Antigravity IDE su Windows
+15 dicembre 2026
+
+Claude Code ha già il suo omino arancione, Clawd, ma lo mostra solo nella
+schermata vuota. Questo kit lo fa restare sopra la casella dei messaggi anche
+durante la chat, come il robot di Codex. Disegno e animazioni restano quelli
+originali di Claude Code.
+
+Installazione
+1. Fai doppio clic su Installa.cmd e attendi la conferma "Omino installato".
+2. Salva il lavoro aperto in Antigravity IDE, premi F1 e seleziona
+   "Developer: Reload Window".
+3. Apri Claude Code. Clawd resta sopra la casella anche dopo i primi messaggi.
+
+Cosa sa fare (già incluso in Claude Code)
+Trascinalo in alto e lascialo andare per il paracadute. Lancialo di lato per
+planare con la tuta alare. Spostalo lungo il bordo per il jetpack.
+Con le animazioni di sistema ridotte resta fermo.
+
+Per rimuoverlo, fai doppio clic su Rimuovi.cmd e ricarica la finestra con F1.
+Claude Code si aggiorna spesso: se Clawd sparisce di nuovo dalla chat,
+riesegui Installa.cmd e ricarica.
+
+Il kit usa Node.js o il motore incluso in Antigravity IDE. Non servono servizi
+in background. Agisce solo sull'estensione Claude Code del profilo Windows
+corrente. Nella cartella webview cambia una condizione in index.js e una
+regola in index.css e newLook.css, che altrimenti nasconderebbe Clawd per via
+del pulsante "Jump to bottom" della chat.
+Conserva una copia dei file originali in %LOCALAPPDATA%\OminoClaude\backup.
+Se la versione installata ha una struttura diversa, il kit si ferma senza
+modificare nulla.
